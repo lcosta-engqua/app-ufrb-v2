@@ -19,7 +19,8 @@
             <h3 class="brand">App UFRB</h3>
             <p class="text-muted small"><strong>Cadastro do PCD</strong></p>
           </div>
-          <form id="cadPcd" action="home.php"  method="post" novalidate>
+          <form id="cadPcd" action="../back/cadastro_pcd.php" method="post" novalidate>
+            <input type="hidden" name="htipo" value="pcd">
             <div class="row g-3">
               <div class="col-12 col-md-4">
                 <label for="name" class="form-label">Nome</label>
@@ -44,7 +45,7 @@
                 <div class="invalid-feedback">Por favor, insira um e-mail válido.</div>
               </div>
 
-              <div class="col-12 col-md-6">
+              <div class="col-12 col-md-4">
                 <label for="tipoDeficiencia" class="form-label">Tipo de deficiência</label>
                 <select class="form-select" id="tipoDeficiencia" name="tipoDeficiencia" required>
                   <option value="" selected disabled>Selecione o tipo de deficiência</option>
@@ -58,15 +59,22 @@
                 </select>
                 <div class="invalid-feedback">Por favor, selecione o tipo de deficiência.</div>
               </div>
-
+              <div class="col-12 col-md-4">
+                <label for="tel" class="form-label">Telefone</label>
+                <input type="password" class="form-control" id="tel" name="tel" placeholder="DDD 00000-0000" required>
+                <div class="invalid-feedback">Por favor, insira um e-mail válido.</div>
+              </div>
               <div class="col-12 col-md-12">
                 <label for="obs" class="form-label">OBS</label>
                 <textarea class="form-control" id="obs" name="obs" rows="3" placeholder="" required></textarea>
                 <div class="invalid-feedback">Por favor, insira uma observação válida.</div>
               </div>
               <div class="row mt-3">
-                <div class="col-12 col-md-4 d-flex justify-content-center mx-auto">
-                  <button type="submit" class="btn btn-primary">Cadastrar</button>
+                <div class="col-12 d-flex justify-content-center">
+                  <div class="d-flex gap-2">
+                    <button type="submit" class="btn btn-primary">Cadastrar</button>
+                    <a href="login.html" class="btn btn-secondary">Voltar</a>
+                  </div>
                 </div>
               </div>
           </form>
